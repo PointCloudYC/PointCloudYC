@@ -13,3 +13,5 @@ Research Scientist · **3D Point Clouds** | **LiDAR Scene Understanding** | **Sc
 | Resource | [`Deep-Learning-On-Point-Clouds`](https://github.com/PointCloudYC/Deep-Learning-On-Point-Clouds) | Curated DL × point cloud reading list |
 
 📧 cyinac [at] connect.ust.hk | [Google Scholar](https://scholar.google.com/citations?user=MD3X7kwAAAAJ) | [ORCID](https://orcid.org/0000-0002-8656-1874) | WeChat: `ychaoonline`
+
+My academic homepage: [homepage](https://pointcloudyc.github.io/)
