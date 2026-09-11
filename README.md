@@ -1,6 +1,6 @@
 ## Hi, I'm Chao YIN (尹超) 👋
 
-Research Scientist · **3D Point Clouds** | **LiDAR Scene Understanding** | **Scan-to-BIM**
+**3D Point Clouds** | **LiDAR Scene Understanding** | **Scan-to-BIM** | **Change Detection**
 
 ### 🗂️ Key Repos
 
